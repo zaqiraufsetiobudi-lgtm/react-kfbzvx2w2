@@ -46,7 +46,7 @@ export default function HOTSGenerator() {
     if (!form.tp.trim()) return "Tujuan Pembelajaran (TP) wajib diisi!";
     if (!form.materi.trim()) return "Materi wajib diisi!";
     if (!form.indikator.trim()) return "Indikator Soal wajib diisi!";
-    if (GEMINI_API_KEY === "MASUKKAN_KEY_KAMU_DI_SINI") return "API Key belum diisi, Bos!";
+    if (GEMINI_API_KEY === AIzaSyCFWIvoONFisIQk7rahExEgM_vlltRb6S4) return "API Key belum diisi, Bos!";
     return null;
   };
 
