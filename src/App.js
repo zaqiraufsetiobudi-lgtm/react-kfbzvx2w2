@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
 // Masukkan API Key kamu di sini secara aman (idealnya pakai process.env.REACT_APP_GEMINI_KEY)
-const GEMINI_API_KEY = "MASUKKAN_KEY_KAMU_DI_SINI";
+const GEMINI_API_KEY = AIzaSyCFWIvoONFisIQk7rahExEgM_vlltRb6S4;
 
 const MAPEL = [
   "Matematika", "IPA / Sains", "IPS", "Bahasa Indonesia", "Bahasa Inggris",
